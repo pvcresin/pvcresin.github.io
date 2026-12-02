@@ -8,6 +8,12 @@ export const articles: NewsData[] = [
     link: 'https://zenn.dev/pvcresin/articles/e2fdf5e20d133a',
   },
   {
+    date: '2026-10-15',
+    title: 'Kaigi on Rails 2026にSilver Sponsorとして協賛します！',
+    at: 'Sansan Tech Blog',
+    link: 'https://buildersbox.corp-sansan.com/entry/2026/10/15/140000',
+  },
+  {
     date: '2026-05-21',
     title: 'EightのエンジニアでRubyKaigi 2026に参加してきました！',
     at: 'Sansan Tech Blog',
