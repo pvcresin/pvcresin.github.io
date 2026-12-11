@@ -28,7 +28,7 @@
     "react-intersection-observer": "9.16.0"
   },
   "devDependencies": {
-    "@babel/core": "7.29.17",
+    "@babel/core": "8.1.7",
     "@next/eslint-plugin-next": "14.2.35",
     "@storybook/addon-actions": "7.6.24",
     "@storybook/addon-essentials": "7.6.24",
