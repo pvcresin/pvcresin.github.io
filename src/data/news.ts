@@ -2,6 +2,12 @@ export type NewsData = { date: string; at?: string; title: string; link?: string
 
 export const articles: NewsData[] = [
   {
+    date: '2026-12-21',
+    title: '生き残っていたMocha・Chai・SinonをVitestに移行しました',
+    at: 'Sansan Tech Blog',
+    link: 'https://buildersbox.corp-sansan.com/entry/eight-mocha-chai-sinon',
+  },
+  {
     date: '2026-11-08',
     title: '関係性から理解する"同一性"の型用語たち',
     at: 'Zenn',
